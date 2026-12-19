@@ -11,7 +11,7 @@ I build AI agents and real-time systems that run in production: Shopify support 
 ![Real-time](https://img.shields.io/badge/real--time-WebSockets-21262d?style=flat-square&logo=socketdotio&logoColor=white)
 ![Open to](https://img.shields.io/badge/open_to-senior_%2F_lead_roles-2ea043?style=flat-square)
 
-[LinkedIn]([https://www.linkedin.com/in/maryam-saleem](https://www.linkedin.com/in/maryam-saleem-5258a9124/)) · [Website](https://maryamsaleem.com) · [Email](mailto:maryamsaleem874@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maryam-saleem](https://www.linkedin.com/in/maryam-saleem-5258a9124/)) · [Website](https://maryamsaleem.com) · [Email](mailto:maryamsaleem874@gmail.com)
 
 </div>
 
